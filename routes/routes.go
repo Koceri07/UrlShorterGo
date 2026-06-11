@@ -15,4 +15,5 @@ func SetupRoutes() *gin.Engine {
 	r.DELETE("/links/:code", handlers.DeleteLink)
 
 	return r
+
 }

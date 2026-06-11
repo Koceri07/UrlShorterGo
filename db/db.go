@@ -29,4 +29,5 @@ func Connect() {
 	}
 
 	log.Println("Qosuldu!")
+
 }
